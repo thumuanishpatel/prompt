@@ -79,3 +79,4 @@ src/      React UI (Tactical HUD components, hooks, geometry/playback/diff libs)
 tests/    Vitest unit, integration, security, and axe accessibility suites
 scripts/  live deployment smoke test
 ```
+# prompt
